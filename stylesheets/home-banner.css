@@ -1,0 +1,32 @@
+.md-typeset .home-banner {
+  display: grid;
+}
+
+.md-typeset .home-banner > h1,
+.md-typeset .home-banner > p {
+  grid-area: 1 / 1;
+  margin: 0;
+}
+
+.md-typeset .home-banner > h1 {
+  z-index: 1;
+  align-self: center;
+  justify-self: start;
+  max-inline-size: 51%;
+  margin-inline-start: 5%;
+  color: #fff;
+  font-size: clamp(1rem, 3.5vw, 1.8rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.md-typeset .home-banner img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 96 / 31;
+  vertical-align: bottom;
+}
+
+[data-md-color-scheme="default"] .md-typeset .home-banner img[src$="#only-light"] {
+  filter: brightness(1.2);
+}
